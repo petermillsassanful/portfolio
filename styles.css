@@ -1546,6 +1546,10 @@ a {
   background: linear-gradient(to right in oklch, var(--clr-project-v2herbal), #4ade80);
 }
 
+.project-card__bar--reelghana {
+  background: linear-gradient(to right in oklch, #e50914, #f5c518);
+}
+
 .project-card__body {
   padding: var(--space-8);
   display: flex;
@@ -1588,6 +1592,33 @@ a {
   border: 1px solid rgba(45, 127, 255, 0.18);
   border-radius: var(--radius-pill);
   padding: 2px var(--space-2);
+}
+
+/* ── Project card preview image ── */
+.project-card__preview {
+  width: 100%;
+  overflow: hidden;
+  flex-shrink: 0;
+  max-height: 160px;
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.project-card__preview-img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+  transition: transform var(--dur-slow) var(--ease-out-expo);
+}
+
+.project-card:hover .project-card__preview-img {
+  transform: scale(1.04);
+}
+
+@media (max-width: 768px) {
+  .project-card__preview { max-height: 130px; }
+  .project-card__preview-img { height: 130px; }
 }
 
 /* Hover overlay — glassmorphic reveal */
@@ -2102,9 +2133,10 @@ a {
     gap: var(--space-5);
   }
 
+  /* With 5 cards: last 2 on row 2 — no need to span full width */
   .projects-grid li:last-child {
-    grid-column: 1 / -1;
-    max-width: 50%;
+    grid-column: auto;
+    max-width: 100%;
   }
 }
 

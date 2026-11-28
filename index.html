@@ -701,6 +701,57 @@
             </article>
           </li>
 
+
+          <!-- ── Project 5: ReelGhana ── -->
+          <li class="project-card glass reveal-item" data-reveal-group="work" data-project-index="4">
+            <article>
+              <span class="project-card__number mono-label" aria-hidden="true">05</span>
+              <div class="project-card__bar project-card__bar--reelghana" aria-hidden="true"></div>
+
+              <!-- Preview image -->
+              <div class="project-card__preview">
+                <picture>
+                  <source srcset="reelghana-preview.webp" type="image/webp">
+                  <img
+                    src="reelghana-preview.jpg"
+                    alt="ReelGhana — Ghana's Cinema Universe screenshot"
+                    class="project-card__preview-img"
+                    loading="lazy"
+                    decoding="async"
+                    width="1200"
+                    height="630"
+                  >
+                </picture>
+              </div>
+
+              <div class="project-card__body">
+                <h3 class="project-card__title">ReelGhana</h3>
+                <p class="project-card__hook">
+                  Ghana's Cinema Universe — a dynamic movie &amp; TV catalogue pulling live data from TMDB. Browse by genre, watch trailers, and discover Ghanaian &amp; African cinema.
+                </p>
+                <ul class="project-card__stack" aria-label="Technologies">
+                  <li class="stack-pill">React</li>
+                  <li class="stack-pill">TMDB API</li>
+                  <li class="stack-pill">Vite</li>
+                  <li class="stack-pill">CSS Modules</li>
+                </ul>
+              </div>
+
+              <div class="project-card__hover-overlay" aria-hidden="true">
+                <span class="project-card__hover-label mono-label">View Case Study</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </div>
+
+              <button
+                class="project-card__trigger"
+                aria-haspopup="dialog"
+                aria-controls="modal-reelghana"
+                data-modal="modal-reelghana"
+                aria-label="Open ReelGhana case study"
+              ><span class="sr-only">Open ReelGhana case study</span></button>
+            </article>
+          </li>
+
         </ul><!-- /projects-grid -->
       </section><!-- /work -->
 
@@ -1042,6 +1093,94 @@
             </a>
             <button class="btn btn--ghost modal__close-btn">Close</button>
           </footer>
+        </div>
+      </dialog>
+
+      <!-- Modal: ReelGhana -->
+      <dialog class="project-modal" id="modal-reelghana" aria-labelledby="modal-reelghana-title">
+        <div class="modal__inner">
+          <header class="modal__header">
+            <div class="modal__meta">
+              <p class="mono-label modal__eyebrow"><span aria-hidden="true">// </span>Project 05</p>
+              <h2 class="modal__title" id="modal-reelghana-title">ReelGhana</h2>
+              <p class="modal__tagline">Ghana's Cinema Universe — browse, discover, stream.</p>
+            </div>
+            <button class="modal__close" aria-label="Close ReelGhana case study">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg>
+            </button>
+          </header>
+
+          <div class="modal__content modal__content--has-gallery">
+            <div class="modal__gallery">
+              <div class="modal__mockup-frame">
+                <picture>
+                  <source srcset="reelghana-preview.webp" type="image/webp">
+                  <img
+                    src="reelghana-preview.jpg"
+                    alt="ReelGhana homepage screenshot"
+                    class="modal__mockup-img"
+                    loading="lazy"
+                    decoding="async"
+                    width="1200"
+                    height="630"
+                  >
+                </picture>
+              </div>
+            </div>
+
+            <div class="modal__description">
+              <h3 class="modal__section-label mono-label">Overview</h3>
+              <p>ReelGhana is a fully responsive movie and TV catalogue platform dedicated to Ghana's cinema universe. It pulls live data from The Movie Database (TMDB) API — featured films rotate on the hero, genres are browsable, and each title opens to a detailed view with trailer playback, cast, and ratings.</p>
+              <p>The challenge was building a data-rich entertainment interface that feels fast and cinematic on any device. Hero imagery is lazy-loaded with progressive enhancement, genre filters update the grid without full page reloads, and the trailer modal streams YouTube embeds on demand — zero blocking resources on initial paint.</p>
+
+              <h3 class="modal__section-label mono-label">My Role</h3>
+              <p>Sole developer and designer. Built the TMDB data layer, the dynamic hero carousel, genre browsing system, trailer modal, and the full responsive layout optimised for both desktop and mobile viewing.</p>
+
+              <div class="modal__detail-grid">
+                <div class="modal__detail-item">
+                  <span class="modal__detail-label mono-label">Type</span>
+                  <span class="modal__detail-value">Movie &amp; TV Catalogue</span>
+                </div>
+                <div class="modal__detail-item">
+                  <span class="modal__detail-label mono-label">Data Source</span>
+                  <span class="modal__detail-value">TMDB API (live)</span>
+                </div>
+                <div class="modal__detail-item">
+                  <span class="modal__detail-label mono-label">Status</span>
+                  <span class="modal__detail-value modal__detail-value--live">
+                    <span class="modal__live-dot" aria-hidden="true"></span>Live
+                  </span>
+                </div>
+              </div>
+
+              <div class="modal__tech">
+                <h3 class="modal__section-label mono-label">Stack</h3>
+                <ul class="modal__tech-pills" aria-label="Technologies used">
+                  <li class="modal__pill">React 18</li>
+                  <li class="modal__pill">Vite</li>
+                  <li class="modal__pill">TMDB REST API</li>
+                  <li class="modal__pill">CSS Modules</li>
+                  <li class="modal__pill">JavaScript (ES2022)</li>
+                  <li class="modal__pill">Vercel</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <footer class="modal__footer">
+            <a
+              href="https://reelghana.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--primary modal__cta"
+              aria-label="Launch ReelGhana live site (opens in new tab)"
+            >
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              Launch Live Site
+            </a>
+            <button class="btn btn--ghost modal__close-btn">Close</button>
+          </footer>
+
         </div>
       </dialog>
 
